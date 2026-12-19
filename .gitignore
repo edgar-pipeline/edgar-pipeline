@@ -1,0 +1,10 @@
+# SEC identity — never commit
+.edgar_user_agent
+
+# Raw EDGAR downloads (24-hour cache; re-fetchable)
+edgar_data/*/raw/
+edgar_data/_cache/
+
+# Python
+__pycache__/
+*.pyc
